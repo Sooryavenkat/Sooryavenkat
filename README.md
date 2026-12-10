@@ -2,7 +2,7 @@
 
 I’m a Product Builder From Chennai, India.
 
-I currently work at Securin, where I build pre-emptive exposure management platform. Before that, I co-founded Productpedia, an ETL platform for B2B Ecommerce.
+I currently work at Securin, where I build unified exposure management platform. Before that, I co-founded Productpedia, an ETL platform for B2B Ecommerce.
 
 **Currently Building**
 - **[Security for PMs & AI Builders](https://sooryav.netlify.app)** — Personal blog bridging practical cybersecurity and secure-by-design practices for PMs, founders, and vibe coders (built with Hugo, PaperMod, and Netlify).
