@@ -9,7 +9,7 @@ I currently work at Securin, where I build unified exposure management platform.
 - **[AI BDLC (Backlog Discovery Lifecycle)](https://github.com/Sooryavenkat/Pendo-listen)** — Agent pipeline that turns Pendo feedback and ideas into routed PM assignments, idea scoring, and leadership dashboards with guarded assignee write-back and durable file-backed state.
 - **[PM Custom Claude Skills Library](https://github.com/Sooryavenkat/product-management-skills)** — Claude Code plugin marketplace and catalog of 16 PM skills covering PRDs, user story mapping, Jira epics/stories, discovery/prioritization, and stakeholder simulation.
 - **[Agent Workspace](https://github.com/Sooryavenkat/vibe-coding-project)** — Claude Code orchestration workspace that takes a backlog item and runs a 6-stage pipeline (Jira intake → customer evidence → codebase grounding → PRD → engineering tickets → clickable prototype) with disk-backed context management and human-in-the-loop checkpoints.
-- **[Competitor Intelligence](https://github.com/Sooryavenkat/competitor-intelligence)** — [One-line description of what the tool or workflow tracks, analyzes, and outputs for competitor research].
+
 
 
 **Earlier Projects (Before AI Era)**
