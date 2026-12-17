@@ -10,7 +10,7 @@ I currently work at Securin, where I build unified exposure management platform.
 - **[PM Custom Claude Skills Library](https://github.com/Sooryavenkat/product-management-skills)** — Claude Code plugin marketplace and catalog of 16 PM skills covering PRDs, user story mapping, Jira epics/stories, discovery/prioritization, and stakeholder simulation.
 
 **Learning Projects**
-- **[Agent Workspace](https://github.com/Sooryavenkat/vibe-coding-project)** — Claude Code orchestration workspace that takes a backlog item and runs a 6-stage pipeline (Jira intake → customer evidence → codebase grounding → PRD → engineering tickets → clickable prototype) with disk-backed context management and human-in-the-loop checkpoints.
+- **[Agent Workspace](https://github.com/Sooryavenkat/vibe-coding-project)** — Claude Code orchestration & scaffolding workspace that takes a backlog item and runs a 5-stage pipeline (Feature intake → codebase grounding → PRD/Spec → engineering tickets → clickable prototype)
 - **[Agent Harness - File Organizer](https://github.com/Sooryavenkat/File-Organize)** — Electron app that flattens download folder and has an AI agent sort files into subfolders.
 - 
 
