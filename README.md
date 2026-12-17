@@ -11,7 +11,7 @@ I currently work at Securin, where I build unified exposure management platform.
 
 **Learning Projects**
 - **[Agent Workspace](https://github.com/Sooryavenkat/vibe-coding-project)** — Claude Code orchestration workspace that takes a backlog item and runs a 6-stage pipeline (Jira intake → customer evidence → codebase grounding → PRD → engineering tickets → clickable prototype) with disk-backed context management and human-in-the-loop checkpoints.
-- **[Agent Harness - File Organizer](https://github.com/Sooryavenkat/File-Organizer))** — Electron app that flattens download folder and has an AI agent sort files into subfolders.
+- **[Agent Harness - File Organizer](https://github.com/Sooryavenkat/File-Organize)** — Electron app that flattens download folder and has an AI agent sort files into subfolders.
 - 
 
 **Earlier Projects (Before AI Era)**
