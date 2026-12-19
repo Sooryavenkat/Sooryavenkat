@@ -14,7 +14,6 @@ I currently work at Securin, where I build unified exposure management platform.
 **Learning Projects**
 - **[Agent Workspace - Feature Prototypes](https://github.com/Sooryavenkat/vibe-coding-project)** — Claude Code orchestration & scaffolding workspace that takes a backlog item and runs a 5-stage pipeline (Feature intake → codebase grounding → PRD/Spec → engineering tickets → clickable prototype)
 - **[Agent Harness - File Organizer](https://github.com/Sooryavenkat/File-Organize)** — Electron app that flattens download folder and has an AI agent sort files into subfolders.
-- 
 
 **Earlier Projects (Before AI Era)**
 - **[Grainger Web Scraper](https://github.com/Sooryavenkat/Grainger_website_webscraping)** — Python web scraping notebook (`Requests`, `BeautifulSoup`, `pandas`) that extracts product listings, pricing, and specifications from Grainger into structured CSV datasets.
