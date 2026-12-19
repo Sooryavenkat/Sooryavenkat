@@ -6,7 +6,7 @@ I currently work at Securin, where I build unified exposure management platform.
 
 **Currently Building**
 - **[Security for PMs & AI Builders](https://sooryav.netlify.app)** — Personal blog bridging practical cybersecurity and secure-by-design practices for PMs, founders, and vibe coders (built with Hugo, PaperMod, and Netlify).
-- **[AI BDLC (Backlog Discovery Lifecycle)](https://github.com/Sooryavenkat/Pendo-listen)** — Agent pipeline that turns Pendo feedback and ideas into routed PM assignments, idea scoring, and leadership dashboards with guarded assignee write-back and durable file-backed state.
+- **[AI BDLC (AI Backlog Discovery Lifecycle)](https://github.com/Sooryavenkat/Pendo-listen)** — Agent pipeline that turns Customer feedback/ideas into PM POD Backlogs(with PM assignments, Impact/Revenue scoring, and leadership dashboard to showcase the backlog hygiene.
 - **[PM Custom Claude Skills Library](https://github.com/Sooryavenkat/product-management-skills)** — Claude Code plugin marketplace and catalog of 16 PM skills covering PRDs, user story mapping, Jira epics/stories, discovery/prioritization, and stakeholder simulation.
 
 **Learning Projects**
