@@ -12,6 +12,7 @@ I currently work at Securin, where I build unified exposure management platform.
 
 
 **AI Learning Projects**
+- **[Learn Agent Harnesses by Building One](https://github.com/Sooryavenkat/Learn-harness-engineering)** — A hands-on, 10-step course I built to learn agent harness engineering as a product manager. Every step is runnable code plus notes on what each step of the harness does.
 - **[Agent Workspace - Feature Prototypes](https://github.com/Sooryavenkat/vibe-coding-project)** — Claude Code orchestration & scaffolding workspace that takes a backlog item and runs a 5-stage pipeline (Feature intake → codebase grounding → PRD/Spec → engineering tickets → clickable prototype) - Used Matt Pocock Coding Agent SKills
 - **[Agent Harness - File Organizer](https://github.com/Sooryavenkat/File-Organize)** — Electron app that flattens download folder and has an AI agent sort files into subfolders.
 
